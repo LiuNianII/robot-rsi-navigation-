@@ -64,3 +64,17 @@ them from the repository root:
 ```text
 python -m zipfile -e results/reference/seed_0_trajectory_traces.zip .
 ```
+
+## Printable table of contents
+
+After building the report PDF, add a chapter TOC with verified page numbers and
+internal links (optional dependencies in requirements-report.txt):
+
+```text
+python -m pip install -r requirements-report.txt
+python src/build_report.py
+python src/add_toc.py --body 报告.pdf --output 报告_含目录.pdf
+```
+
+The body PDF is preserved. Optional --front arguments place submission forms
+before the TOC. Private forms are not included in this repository.

@@ -1,3 +1,4 @@
 # Optional document/figure authoring; not needed to run the RSI experiment.
 reportlab>=4.0,<5
 Pillow>=10
+pypdf>=5
