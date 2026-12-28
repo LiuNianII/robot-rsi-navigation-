@@ -1,0 +1,539 @@
+{
+  "created_utc": "2026-12-28T07:28:17Z",
+  "maps_per_seed": 120,
+  "map_seed_rule": "60000+seed",
+  "policy_sha256": {
+    "0": "b5c4a1cddf02c7d1e638d640926ade7e3a7dd4c5aaa34616d07b77f375e00b76",
+    "1": "6663ec30c68877a770f3bb948f2606db0d0becd761e85ec18da3cb7ff8a52f3f",
+    "2": "bf308f4b6f65f169a4cfd46b939b3f7f380077f59d0f31d668539220ef245e21",
+    "3": "a61e7d26248d64206a3f404c14aa39fe7e926d94840968bc5fa61cd85fa32f68",
+    "4": "636bed8969876246929d994871756ba371e9557c14e1b523b90a5e6295254b92"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "map_seed": 60000,
+      "methods": {
+        "neural": {
+          "success": 0.24166666666666667,
+          "steps": 439.7,
+          "collisions": 0.0,
+          "revisits": 430.3833333333333,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.22865352483773538,
+          "utility": 0.1653298611111111,
+          "collision_failure": 0.0,
+          "loop_failure": 0.7583333333333333,
+          "optimal": 11.991666666666667
+        },
+        "hand_fixed": {
+          "success": 1.0,
+          "steps": 25.625,
+          "collisions": 0.0,
+          "revisits": 8.375,
+          "expansions": 18.166666666666668,
+          "planner_calls": 2.216666666666667,
+          "spl": 0.6745262592550277,
+          "utility": 0.9951878819444444,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.991666666666667
+        },
+        "rsi": {
+          "success": 1.0,
+          "steps": 36.875,
+          "collisions": 0.0,
+          "revisits": 19.341666666666665,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.5979643133956645,
+          "utility": 0.9935980902777779,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.991666666666667
+        },
+        "random_search": {
+          "success": 0.9666666666666667,
+          "steps": 36.45,
+          "collisions": 0.0,
+          "revisits": 22.408333333333335,
+          "expansions": 1075.3916666666667,
+          "planner_calls": 22.375,
+          "spl": 0.7047575261652406,
+          "utility": 0.9388307083333333,
+          "collision_failure": 0.0,
+          "loop_failure": 0.03333333333333333,
+          "optimal": 11.991666666666667
+        },
+        "blind_mutation": {
+          "success": 1.0,
+          "steps": 24.875,
+          "collisions": 0.0,
+          "revisits": 8.308333333333334,
+          "expansions": 73.6,
+          "planner_calls": 8.308333333333334,
+          "spl": 0.6680311295563939,
+          "utility": 0.994209423611111,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.991666666666667
+        },
+        "no_rollback": {
+          "success": 0.975,
+          "steps": 37.75833333333333,
+          "collisions": 0.0,
+          "revisits": 21.666666666666668,
+          "expansions": 426.19166666666666,
+          "planner_calls": 15.358333333333333,
+          "spl": 0.625630746138098,
+          "utility": 0.9599209004629631,
+          "collision_failure": 0.0,
+          "loop_failure": 0.025,
+          "optimal": 11.991666666666667
+        }
+      },
+      "heldout_optimal_action_accuracy": 0.8832909637162006,
+      "heldout_states": 12981
+    },
+    {
+      "seed": 1,
+      "map_seed": 60001,
+      "methods": {
+        "neural": {
+          "success": 0.2,
+          "steps": 463.15833333333336,
+          "collisions": 0.0,
+          "revisits": 454.6,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.18956228956228957,
+          "utility": 0.1195905671296296,
+          "collision_failure": 0.0,
+          "loop_failure": 0.8,
+          "optimal": 11.55
+        },
+        "hand_fixed": {
+          "success": 1.0,
+          "steps": 26.55,
+          "collisions": 0.0,
+          "revisits": 8.808333333333334,
+          "expansions": 16.416666666666668,
+          "planner_calls": 1.8916666666666666,
+          "spl": 0.6277433719490583,
+          "utility": 0.9950622916666667,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.55
+        },
+        "rsi": {
+          "success": 0.9583333333333334,
+          "steps": 54.55833333333333,
+          "collisions": 21.591666666666665,
+          "revisits": 16.366666666666667,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.5536437424794414,
+          "utility": 0.9413642939814814,
+          "collision_failure": 0.041666666666666664,
+          "loop_failure": 0.0,
+          "optimal": 11.55
+        },
+        "random_search": {
+          "success": 1.0,
+          "steps": 26.55,
+          "collisions": 0.0,
+          "revisits": 8.808333333333334,
+          "expansions": 16.416666666666668,
+          "planner_calls": 1.8916666666666666,
+          "spl": 0.6277433719490583,
+          "utility": 0.9950622916666667,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.55
+        },
+        "blind_mutation": {
+          "success": 1.0,
+          "steps": 29.1,
+          "collisions": 0.0,
+          "revisits": 11.391666666666667,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.6227465683261817,
+          "utility": 0.9949479166666667,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 11.55
+        },
+        "no_rollback": {
+          "success": 0.975,
+          "steps": 38.99166666666667,
+          "collisions": 0.0,
+          "revisits": 22.775,
+          "expansions": 333.5,
+          "planner_calls": 15.016666666666667,
+          "spl": 0.5912470333960703,
+          "utility": 0.9615606134259259,
+          "collision_failure": 0.0,
+          "loop_failure": 0.025,
+          "optimal": 11.55
+        }
+      },
+      "heldout_optimal_action_accuracy": 0.8714984092496314,
+      "heldout_states": 12887
+    },
+    {
+      "seed": 2,
+      "map_seed": 60002,
+      "methods": {
+        "neural": {
+          "success": 0.14166666666666666,
+          "steps": 496.06666666666666,
+          "collisions": 0.0,
+          "revisits": 488.64166666666665,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.13656517094017093,
+          "utility": 0.055543981481481465,
+          "collision_failure": 0.0,
+          "loop_failure": 0.8583333333333333,
+          "optimal": 12.283333333333333
+        },
+        "hand_fixed": {
+          "success": 1.0,
+          "steps": 39.68333333333333,
+          "collisions": 0.0,
+          "revisits": 18.333333333333332,
+          "expansions": 51.175,
+          "planner_calls": 5.825,
+          "spl": 0.5448023790910083,
+          "utility": 0.9920870324074075,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.283333333333333
+        },
+        "rsi": {
+          "success": 1.0,
+          "steps": 42.61666666666667,
+          "collisions": 0.0,
+          "revisits": 21.933333333333334,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.5382898986516764,
+          "utility": 0.9926012731481482,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.283333333333333
+        },
+        "random_search": {
+          "success": 1.0,
+          "steps": 43.041666666666664,
+          "collisions": 1.3916666666666666,
+          "revisits": 20.883333333333333,
+          "expansions": 15.258333333333333,
+          "planner_calls": 1.8916666666666666,
+          "spl": 0.5386658035763567,
+          "utility": 0.9917391041666667,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.283333333333333
+        },
+        "blind_mutation": {
+          "success": 0.9833333333333333,
+          "steps": 39.75,
+          "collisions": 0.39166666666666666,
+          "revisits": 18.283333333333335,
+          "expansions": 237.29166666666666,
+          "planner_calls": 10.391666666666667,
+          "spl": 0.5909948433772619,
+          "utility": 0.971550462962963,
+          "collision_failure": 0.0,
+          "loop_failure": 0.016666666666666666,
+          "optimal": 12.283333333333333
+        },
+        "no_rollback": {
+          "success": 0.95,
+          "steps": 58.05,
+          "collisions": 0.0,
+          "revisits": 40.69166666666667,
+          "expansions": 632.3416666666667,
+          "planner_calls": 30.733333333333334,
+          "spl": 0.5138187409835591,
+          "utility": 0.9272750416666667,
+          "collision_failure": 0.0,
+          "loop_failure": 0.05,
+          "optimal": 12.283333333333333
+        }
+      },
+      "heldout_optimal_action_accuracy": 0.8521442947824741,
+      "heldout_states": 12918
+    },
+    {
+      "seed": 3,
+      "map_seed": 60003,
+      "methods": {
+        "neural": {
+          "success": 0.18333333333333332,
+          "steps": 472.5416666666667,
+          "collisions": 4.791666666666667,
+          "revisits": 458.9166666666667,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.17234709734709736,
+          "utility": 0.09963107638888888,
+          "collision_failure": 0.008333333333333333,
+          "loop_failure": 0.8083333333333333,
+          "optimal": 12.05
+        },
+        "hand_fixed": {
+          "success": 1.0,
+          "steps": 30.0,
+          "collisions": 0.0,
+          "revisits": 11.125,
+          "expansions": 24.866666666666667,
+          "planner_calls": 2.8666666666666667,
+          "spl": 0.6114840270257453,
+          "utility": 0.9942943333333332,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.05
+        },
+        "rsi": {
+          "success": 1.0,
+          "steps": 27.8,
+          "collisions": 0.0,
+          "revisits": 7.841666666666667,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.6545455382768753,
+          "utility": 0.9951736111111112,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.05
+        },
+        "random_search": {
+          "success": 0.9916666666666667,
+          "steps": 34.4,
+          "collisions": 0.0,
+          "revisits": 15.608333333333333,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.6092214150862603,
+          "utility": 0.9856944444444444,
+          "collision_failure": 0.0,
+          "loop_failure": 0.008333333333333333,
+          "optimal": 12.05
+        },
+        "blind_mutation": {
+          "success": 0.9666666666666667,
+          "steps": 48.983333333333334,
+          "collisions": 0.025,
+          "revisits": 34.31666666666667,
+          "expansions": 597.0,
+          "planner_calls": 25.308333333333334,
+          "spl": 0.5238126287700527,
+          "utility": 0.9462139351851853,
+          "collision_failure": 0.0,
+          "loop_failure": 0.03333333333333333,
+          "optimal": 12.05
+        },
+        "no_rollback": {
+          "success": 0.9833333333333333,
+          "steps": 35.325,
+          "collisions": 0.0,
+          "revisits": 19.008333333333333,
+          "expansions": 265.56666666666666,
+          "planner_calls": 11.95,
+          "spl": 0.593202035137185,
+          "utility": 0.9718891875000001,
+          "collision_failure": 0.0,
+          "loop_failure": 0.016666666666666666,
+          "optimal": 12.05
+        }
+      },
+      "heldout_optimal_action_accuracy": 0.8796296296296297,
+      "heldout_states": 12960
+    },
+    {
+      "seed": 4,
+      "map_seed": 60004,
+      "methods": {
+        "neural": {
+          "success": 0.14166666666666666,
+          "steps": 495.89166666666665,
+          "collisions": 0.0,
+          "revisits": 488.425,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.14,
+          "utility": 0.05557436342592592,
+          "collision_failure": 0.0,
+          "loop_failure": 0.8583333333333333,
+          "optimal": 12.1
+        },
+        "hand_fixed": {
+          "success": 1.0,
+          "steps": 39.88333333333333,
+          "collisions": 0.0,
+          "revisits": 19.166666666666668,
+          "expansions": 56.3,
+          "planner_calls": 6.466666666666667,
+          "spl": 0.5456413721297885,
+          "utility": 0.9919498101851851,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.1
+        },
+        "rsi": {
+          "success": 1.0,
+          "steps": 42.583333333333336,
+          "collisions": 0.0,
+          "revisits": 22.55,
+          "expansions": 0.0,
+          "planner_calls": 0.0,
+          "spl": 0.5392338069870298,
+          "utility": 0.9926070601851852,
+          "collision_failure": 0.0,
+          "loop_failure": 0.0,
+          "optimal": 12.1
+        },
+        "random_search": {
+          "success": 0.9666666666666667,
+          "steps": 38.291666666666664,
+          "collisions": 0.0,
+          "revisits": 21.616666666666667,
+          "expansions": 1025.9166666666667,
+          "planner_calls": 21.583333333333332,
+          "spl": 0.6675235698928937,
+          "utility": 0.9395004745370369,
+          "collision_failure": 0.0,
+          "loop_failure": 0.03333333333333333,
+          "optimal": 12.1
+        },
+        "blind_mutation": {
+          "success": 0.9666666666666667,
+          "steps": 38.291666666666664,
+          "collisions": 0.0,
+          "revisits": 21.616666666666667,
+          "expansions": 1025.9166666666667,
+          "planner_calls": 21.583333333333332,
+          "spl": 0.6675235698928937,
+          "utility": 0.9395004745370369,
+          "collision_failure": 0.0,
+          "loop_failure": 0.03333333333333333,
+          "optimal": 12.1
+        },
+        "no_rollback": {
+          "success": 0.9583333333333334,
+          "steps": 52.516666666666666,
+          "collisions": 0.0,
+          "revisits": 35.266666666666666,
+          "expansions": 538.1083333333333,
+          "planner_calls": 25.066666666666666,
+          "spl": 0.5208366045230242,
+          "utility": 0.9384536898148148,
+          "collision_failure": 0.0,
+          "loop_failure": 0.041666666666666664,
+          "optimal": 12.1
+        }
+      },
+      "heldout_optimal_action_accuracy": 0.8770358934774218,
+      "heldout_states": 12955
+    }
+  ],
+  "aggregate": {
+    "neural": {
+      "success": 0.18166666666666664,
+      "steps": 473.4716666666667,
+      "collisions": 0.9583333333333334,
+      "revisits": 464.1933333333333,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.17342561653745864,
+      "utility": 0.09913396990740739,
+      "collision_failure": 0.0016666666666666666,
+      "loop_failure": 0.8166666666666667,
+      "optimal": 11.995000000000001
+    },
+    "hand_fixed": {
+      "success": 1.0,
+      "steps": 32.34833333333333,
+      "collisions": 0.0,
+      "revisits": 13.161666666666667,
+      "expansions": 33.385000000000005,
+      "planner_calls": 3.853333333333333,
+      "spl": 0.6008394818901256,
+      "utility": 0.9937162699074072,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 11.995000000000001
+    },
+    "rsi": {
+      "success": 0.9916666666666668,
+      "steps": 40.88666666666667,
+      "collisions": 4.318333333333333,
+      "revisits": 17.606666666666666,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5767354599581375,
+      "utility": 0.9830688657407407,
+      "collision_failure": 0.008333333333333333,
+      "loop_failure": 0.0,
+      "optimal": 11.995000000000001
+    },
+    "random_search": {
+      "success": 0.985,
+      "steps": 35.74666666666666,
+      "collisions": 0.2783333333333333,
+      "revisits": 17.865,
+      "expansions": 426.5966666666667,
+      "planner_calls": 9.548333333333332,
+      "spl": 0.629582337333962,
+      "utility": 0.9701654046296296,
+      "collision_failure": 0.0,
+      "loop_failure": 0.015,
+      "optimal": 11.995000000000001
+    },
+    "blind_mutation": {
+      "success": 0.9833333333333334,
+      "steps": 36.199999999999996,
+      "collisions": 0.08333333333333334,
+      "revisits": 18.78333333333334,
+      "expansions": 386.76166666666666,
+      "planner_calls": 13.118333333333334,
+      "spl": 0.6146217479845568,
+      "utility": 0.9692844425925926,
+      "collision_failure": 0.0,
+      "loop_failure": 0.01666666666666667,
+      "optimal": 11.995000000000001
+    },
+    "no_rollback": {
+      "success": 0.9683333333333334,
+      "steps": 44.52833333333333,
+      "collisions": 0.0,
+      "revisits": 27.88166666666666,
+      "expansions": 439.1416666666666,
+      "planner_calls": 19.625,
+      "spl": 0.5689470320355873,
+      "utility": 0.9518198865740741,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03166666666666666,
+      "optimal": 11.995000000000001
+    }
+  },
+  "source_sha256": "9707c0782886497a88c2ccf9bfd7f0020d5414a626dc6526f20e06cfe7be9ba8",
+  "rsi_minus_random_success": {
+    "per_seed": [
+      0.033333333333333326,
+      -0.04166666666666663,
+      0.0,
+      0.008333333333333304,
+      0.033333333333333326
+    ],
+    "mean": 0.006666666666666665,
+    "seed_bootstrap_95_interval": [
+      -0.018333333333333313,
+      0.02833333333333332
+    ]
+  }
+}

@@ -1,0 +1,638 @@
+[
+  {
+    "round": 0,
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.15,
+      "steps": 491.45,
+      "collisions": 0.0,
+      "revisits": 484.43333333333334,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.1368431276326013,
+      "utility": 0.06467881944444445,
+      "collision_failure": 0.0,
+      "loop_failure": 0.85,
+      "optimal": 12.583333333333334
+    },
+    "accepted": true,
+    "reason": "initial frozen neural policy"
+  },
+  {
+    "round": 1,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.8833333333333333,
+      "steps": 108.1,
+      "collisions": 61.416666666666664,
+      "revisits": 28.466666666666665,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.4101870068221862,
+      "utility": 0.8432407407407407,
+      "collision_failure": 0.11666666666666667,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.7785619212962964,
+    "paired_gain_lower_bound": 0.6675578885373243,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.8833333333333333,
+      "steps": 108.1,
+      "collisions": 61.416666666666664,
+      "revisits": 28.466666666666665,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.4101870068221862,
+      "utility": 0.8432407407407407,
+      "collision_failure": 0.11666666666666667,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 2,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 57.61666666666667,
+      "collisions": 0.0,
+      "revisits": 37.15,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.4336763807645833,
+      "utility": 0.9899971064814815,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.14675636574074075,
+    "paired_gain_lower_bound": 0.06049241024565656,
+    "accepted": true,
+    "reason": "collision feedback prioritizes action safety mask; mutate safety",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 57.61666666666667,
+      "collisions": 0.0,
+      "revisits": 37.15,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.4336763807645833,
+      "utility": 0.9899971064814815,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 3,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.15,
+      "steps": 491.45,
+      "collisions": 0.0,
+      "revisits": 484.43333333333334,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.1368431276326013,
+      "utility": 0.06467881944444445,
+      "collision_failure": 0.0,
+      "loop_failure": 0.85,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": -0.9253182870370372,
+    "paired_gain_lower_bound": -1.008350891948967,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.15,
+      "steps": 491.45,
+      "collisions": 0.0,
+      "revisits": 484.43333333333334,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.1368431276326013,
+      "utility": 0.06467881944444445,
+      "collision_failure": 0.0,
+      "loop_failure": 0.85,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 4,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 38.88333333333333,
+      "collisions": 0.0,
+      "revisits": 18.066666666666666,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5120330394703758,
+      "utility": 0.9932494212962965,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.9285706018518518,
+    "paired_gain_lower_bound": 0.8452755842343586,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 38.88333333333333,
+      "collisions": 0.0,
+      "revisits": 18.066666666666666,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5120330394703758,
+      "utility": 0.9932494212962965,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 5,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 30.483333333333334,
+      "collisions": 0.0,
+      "revisits": 9.366666666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5704762085892553,
+      "utility": 0.9947077546296296,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.00145833333333333,
+    "paired_gain_lower_bound": 0.0005912560251620589,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 30.483333333333334,
+      "collisions": 0.0,
+      "revisits": 9.366666666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5704762085892553,
+      "utility": 0.9947077546296296,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 6,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 30.316666666666666,
+      "collisions": 0.0,
+      "revisits": 9.166666666666666,
+      "expansions": 8.616666666666667,
+      "planner_calls": 1.1166666666666667,
+      "spl": 0.570230663574912,
+      "utility": 0.9945643564814814,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": -0.00014339814814815315,
+    "paired_gain_lower_bound": -0.00036443583281872184,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate radius",
+    "config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 30.316666666666666,
+      "collisions": 0.0,
+      "revisits": 9.166666666666666,
+      "expansions": 8.616666666666667,
+      "planner_calls": 1.1166666666666667,
+      "spl": 0.570230663574912,
+      "utility": 0.9945643564814814,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 7,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.9833333333333333,
+      "steps": 59.3,
+      "collisions": 0.0,
+      "revisits": 39.733333333333334,
+      "expansions": 193.71666666666667,
+      "planner_calls": 21.666666666666668,
+      "spl": 0.419742791932381,
+      "utility": 0.9691638611111111,
+      "collision_failure": 0.0,
+      "loop_failure": 0.016666666666666666,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": -0.02540049537037037,
+    "paired_gain_lower_bound": -0.05670379584573301,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.9833333333333333,
+      "steps": 59.3,
+      "collisions": 0.0,
+      "revisits": 39.733333333333334,
+      "expansions": 193.71666666666667,
+      "planner_calls": 21.666666666666668,
+      "spl": 0.419742791932381,
+      "utility": 0.9691638611111111,
+      "collision_failure": 0.0,
+      "loop_failure": 0.016666666666666666,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 8,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 45.71666666666667,
+      "collisions": 0.0,
+      "revisits": 25.266666666666666,
+      "expansions": 92.33333333333333,
+      "planner_calls": 10.35,
+      "spl": 0.47904903446281716,
+      "utility": 0.9902164120370371,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.02105255092592592,
+    "paired_gain_lower_bound": -0.009422906938329988,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 2,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 45.71666666666667,
+      "collisions": 0.0,
+      "revisits": 25.266666666666666,
+      "expansions": 92.33333333333333,
+      "planner_calls": 10.35,
+      "spl": 0.47904903446281716,
+      "utility": 0.9902164120370371,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 9,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 43.68333333333333,
+      "collisions": 0.0,
+      "revisits": 21.55,
+      "expansions": 59.43333333333333,
+      "planner_calls": 7.133333333333334,
+      "spl": 0.5077857075676103,
+      "utility": 0.9912274212962964,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.0010110092592592582,
+    "paired_gain_lower_bound": -0.00172031928687011,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 1.0,
+      "steps": 43.68333333333333,
+      "collisions": 0.0,
+      "revisits": 21.55,
+      "expansions": 59.43333333333333,
+      "planner_calls": 7.133333333333334,
+      "spl": 0.5077857075676103,
+      "utility": 0.9912274212962964,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 10,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 2,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 50.63333333333333,
+      "collisions": 0.0,
+      "revisits": 30.616666666666667,
+      "expansions": 432.93333333333334,
+      "planner_calls": 19.95,
+      "spl": 0.5145834360641619,
+      "utility": 0.9492174907407408,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": -0.04200993055555556,
+    "paired_gain_lower_bound": -0.0911160237868461,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate radius",
+    "config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 50.63333333333333,
+      "collisions": 0.0,
+      "revisits": 30.616666666666667,
+      "expansions": 432.93333333333334,
+      "planner_calls": 19.95,
+      "spl": 0.5145834360641619,
+      "utility": 0.9492174907407408,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 11,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 1.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.95,
+      "steps": 65.58333333333333,
+      "collisions": 0.0,
+      "revisits": 49.38333333333333,
+      "expansions": 916.3666666666667,
+      "planner_calls": 37.15,
+      "spl": 0.4352879587277812,
+      "utility": 0.9202866712962963,
+      "collision_failure": 0.0,
+      "loop_failure": 0.05,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": -0.028930819444444443,
+    "paired_gain_lower_bound": -0.06819100900670175,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.95,
+      "steps": 65.58333333333333,
+      "collisions": 0.0,
+      "revisits": 49.38333333333333,
+      "expansions": 916.3666666666667,
+      "planner_calls": 37.15,
+      "spl": 0.4352879587277812,
+      "utility": 0.9202866712962963,
+      "collision_failure": 0.0,
+      "loop_failure": 0.05,
+      "optimal": 12.583333333333334
+    }
+  },
+  {
+    "round": 12,
+    "parent_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 4,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 4,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 53.13333333333333,
+      "collisions": 0.0,
+      "revisits": 34.13333333333333,
+      "expansions": 502.3333333333333,
+      "planner_calls": 22.05,
+      "spl": 0.4887807970097146,
+      "utility": 0.947395462962963,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.583333333333334
+    },
+    "paired_mean_gain": 0.027108791666666656,
+    "paired_gain_lower_bound": -0.012253140149750031,
+    "accepted": true,
+    "reason": "revisit feedback prioritizes memory, then bounded recovery; mutate visit_penalty",
+    "config": {
+      "safety": true,
+      "visit_penalty": 0.5,
+      "radius": 4,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 53.13333333333333,
+      "collisions": 0.0,
+      "revisits": 34.13333333333333,
+      "expansions": 502.3333333333333,
+      "planner_calls": 22.05,
+      "spl": 0.4887807970097146,
+      "utility": 0.947395462962963,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.583333333333334
+    }
+  }
+]

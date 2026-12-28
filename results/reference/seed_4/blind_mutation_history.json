@@ -1,0 +1,638 @@
+[
+  {
+    "round": 0,
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.08333333333333333,
+      "steps": 528.8833333333333,
+      "collisions": 0.0,
+      "revisits": 521.6166666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.08,
+      "utility": -0.008486689814814818,
+      "collision_failure": 0.0,
+      "loop_failure": 0.9166666666666666,
+      "optimal": 12.3
+    },
+    "accepted": true,
+    "reason": "initial frozen neural policy"
+  },
+  {
+    "round": 1,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.08333333333333333,
+      "steps": 528.8833333333333,
+      "collisions": 0.0,
+      "revisits": 521.6166666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.08,
+      "utility": -0.008486689814814818,
+      "collision_failure": 0.0,
+      "loop_failure": 0.9166666666666666,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.0,
+    "paired_gain_lower_bound": 0.0,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate safety",
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.08333333333333333,
+      "steps": 528.8833333333333,
+      "collisions": 0.0,
+      "revisits": 521.6166666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.08,
+      "utility": -0.008486689814814818,
+      "collision_failure": 0.0,
+      "loop_failure": 0.9166666666666666,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 2,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 52.55,
+      "collisions": 0.0,
+      "revisits": 37.833333333333336,
+      "expansions": 1104.9,
+      "planner_calls": 27.05,
+      "spl": 0.4386466017636084,
+      "utility": 0.9354454027777778,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.9439320925925927,
+    "paired_gain_lower_bound": 0.8589957844448171,
+    "accepted": true,
+    "reason": "feedback-blind local mutation; mutate radius",
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 4
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 52.55,
+      "collisions": 0.0,
+      "revisits": 37.833333333333336,
+      "expansions": 1104.9,
+      "planner_calls": 27.05,
+      "spl": 0.4386466017636084,
+      "utility": 0.9354454027777778,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 3,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 4
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 39.21666666666667,
+      "collisions": 0.0,
+      "revisits": 24.5,
+      "expansions": 997.6666666666666,
+      "planner_calls": 24.466666666666665,
+      "spl": 0.6287282729827963,
+      "utility": 0.9399048842592592,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.004459481481481484,
+    "paired_gain_lower_bound": 0.002972156157808304,
+    "accepted": true,
+    "reason": "feedback-blind local mutation; mutate trigger",
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 39.21666666666667,
+      "collisions": 0.0,
+      "revisits": 24.5,
+      "expansions": 997.6666666666666,
+      "planner_calls": 24.466666666666665,
+      "spl": 0.6287282729827963,
+      "utility": 0.9399048842592592,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 4,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 0,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.08333333333333333,
+      "steps": 528.8833333333333,
+      "collisions": 0.0,
+      "revisits": 521.6166666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.08,
+      "utility": -0.008486689814814818,
+      "collision_failure": 0.0,
+      "loop_failure": 0.9166666666666666,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": -0.9483915740740739,
+    "paired_gain_lower_bound": -1.0337503690352876,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate radius",
+    "config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 39.21666666666667,
+      "collisions": 0.0,
+      "revisits": 24.5,
+      "expansions": 997.6666666666666,
+      "planner_calls": 24.466666666666665,
+      "spl": 0.6287282729827963,
+      "utility": 0.9399048842592592,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 5,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 0.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.002703314814814817,
+    "paired_gain_lower_bound": 0.0018323392599471243,
+    "accepted": true,
+    "reason": "feedback-blind local mutation; mutate visit_penalty",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 6,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": true,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.0,
+      "revisits": 21.533333333333335,
+      "expansions": 868.9,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.9426133194444443,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 5.1203703703687575e-06,
+    "paired_gain_lower_bound": -3.2770370370360037e-06,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate safety",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 7,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 1.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.21666666666667,
+      "collisions": 0.016666666666666666,
+      "revisits": 22.366666666666667,
+      "expansions": 908.4166666666666,
+      "planner_calls": 22.35,
+      "spl": 0.6559843958501028,
+      "utility": 0.9418577083333335,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": -0.0007504907407407464,
+    "paired_gain_lower_bound": -0.0011751172531802036,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate visit_penalty",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 8,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 0.5,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.35,
+      "collisions": 0.016666666666666666,
+      "revisits": 23.25,
+      "expansions": 944.8166666666667,
+      "planner_calls": 23.233333333333334,
+      "spl": 0.6534325582899194,
+      "utility": 0.9411065601851852,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": -0.001501638888888888,
+    "paired_gain_lower_bound": -0.002125766588105531,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate visit_penalty",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 9,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 4
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 26.233333333333334,
+      "collisions": 0.1,
+      "revisits": 6.666666666666667,
+      "expansions": 20.666666666666668,
+      "planner_calls": 0.6166666666666667,
+      "spl": 0.6071278727182161,
+      "utility": 0.9949975462962964,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.05238934722222222,
+    "paired_gain_lower_bound": -0.007362155082960703,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate trigger",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 10,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 0,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9,
+      "steps": 77.71666666666667,
+      "collisions": 53.21666666666667,
+      "revisits": 6.216666666666667,
+      "expansions": 0.0,
+      "planner_calls": 0.0,
+      "spl": 0.5760274283905542,
+      "utility": 0.8680295138888888,
+      "collision_failure": 0.1,
+      "loop_failure": 0.0,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": -0.07457868518518516,
+    "paired_gain_lower_bound": -0.16429084300185282,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate radius",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 11,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 4,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 0.9833333333333333,
+      "steps": 29.733333333333334,
+      "collisions": 0.016666666666666666,
+      "revisits": 12.116666666666667,
+      "expansions": 292.65,
+      "planner_calls": 12.116666666666667,
+      "spl": 0.6549990401062793,
+      "utility": 0.9723125092592592,
+      "collision_failure": 0.0,
+      "loop_failure": 0.016666666666666666,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.029704310185185188,
+    "paired_gain_lower_bound": -0.041613480163473465,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate radius",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  },
+  {
+    "round": 12,
+    "parent_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "candidate_config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 2,
+      "trigger": 2
+    },
+    "candidate_metrics": {
+      "success": 1.0,
+      "steps": 20.883333333333333,
+      "collisions": 0.016666666666666666,
+      "revisits": 3.0833333333333335,
+      "expansions": 26.533333333333335,
+      "planner_calls": 3.1,
+      "spl": 0.6651476761448806,
+      "utility": 0.9958379675925926,
+      "collision_failure": 0.0,
+      "loop_failure": 0.0,
+      "optimal": 12.3
+    },
+    "paired_mean_gain": 0.053229768518518523,
+    "paired_gain_lower_bound": -0.006485654020827639,
+    "accepted": false,
+    "reason": "feedback-blind local mutation; mutate radius",
+    "config": {
+      "safety": false,
+      "visit_penalty": 2.0,
+      "radius": 6,
+      "trigger": 2
+    },
+    "metrics": {
+      "success": 0.9666666666666667,
+      "steps": 38.45,
+      "collisions": 0.016666666666666666,
+      "revisits": 21.516666666666666,
+      "expansions": 868.8666666666667,
+      "planner_calls": 21.5,
+      "spl": 0.6511107769079035,
+      "utility": 0.942608199074074,
+      "collision_failure": 0.0,
+      "loop_failure": 0.03333333333333333,
+      "optimal": 12.3
+    }
+  }
+]

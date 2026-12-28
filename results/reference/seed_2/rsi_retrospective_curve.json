@@ -1,0 +1,67 @@
+[
+  {
+    "round": 0,
+    "test_success": 0.175,
+    "validation_success": 0.15
+  },
+  {
+    "round": 1,
+    "test_success": 0.9583333333333334,
+    "validation_success": 0.8833333333333333
+  },
+  {
+    "round": 2,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 3,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 4,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 5,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 6,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 7,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 8,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 9,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 10,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 11,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  },
+  {
+    "round": 12,
+    "test_success": 0.9916666666666667,
+    "validation_success": 1.0
+  }
+]

@@ -1,0 +1,2177 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "methods": {
+        "neural": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.15833333333333333,
+            "steps": 486.60833333333335,
+            "collisions": 0.0,
+            "revisits": 477.7583333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.1545959595959596,
+            "utility": 0.0738527199074074,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8416666666666667,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 0.08333333333333333,
+            "steps": 529.0,
+            "collisions": 0.0,
+            "revisits": 521.2666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.0778062678062678,
+            "utility": -0.008506944444444458,
+            "collision_failure": 0.0,
+            "loop_failure": 0.9166666666666666,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 0
+        },
+        "hand_fixed": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 40.175,
+            "collisions": 0.0,
+            "revisits": 18.858333333333334,
+            "expansions": 52.55,
+            "planner_calls": 6.141666666666667,
+            "spl": 0.5787077595940265,
+            "utility": 0.9919741736111111,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 39.516666666666666,
+            "collisions": 0.0,
+            "revisits": 18.958333333333332,
+            "expansions": 50.93333333333333,
+            "planner_calls": 6.8,
+            "spl": 0.5599132088414,
+            "utility": 0.992120800925926,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 0
+        },
+        "rsi": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 53.25833333333333,
+            "collisions": 0.0,
+            "revisits": 33.11666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5106679389654587,
+            "utility": 0.9907537615740741,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 56.166666666666664,
+            "collisions": 0.0,
+            "revisits": 36.708333333333336,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.48345918024774576,
+            "utility": 0.9902488425925926,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 2
+        },
+        "random_search": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 6,
+            "trigger": 2
+          },
+          "test": {
+            "success": 0.95,
+            "steps": 48.11666666666667,
+            "collisions": 0.0,
+            "revisits": 33.025,
+            "expansions": 1314.625,
+            "planner_calls": 32.975,
+            "spl": 0.6617371368287501,
+            "utility": 0.9153539120370371,
+            "collision_failure": 0.0,
+            "loop_failure": 0.05,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 0.95,
+            "steps": 49.15,
+            "collisions": 0.0,
+            "revisits": 33.9,
+            "expansions": 1265.9916666666666,
+            "planner_calls": 33.85,
+            "spl": 0.6403783618789921,
+            "utility": 0.9161471805555554,
+            "collision_failure": 0.0,
+            "loop_failure": 0.05,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 1
+        },
+        "blind_mutation": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 2,
+            "trigger": 2
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 33.175,
+            "collisions": 0.0,
+            "revisits": 14.175,
+            "expansions": 121.04166666666667,
+            "planner_calls": 14.175,
+            "spl": 0.6242759087418721,
+            "utility": 0.9918196180555555,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 30.783333333333335,
+            "collisions": 0.0,
+            "revisits": 12.85,
+            "expansions": 98.16666666666667,
+            "planner_calls": 12.85,
+            "spl": 0.5967212555153023,
+            "utility": 0.992692337962963,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 2
+        },
+        "no_rollback": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9833333333333333,
+            "steps": 42.09166666666667,
+            "collisions": 0.0,
+            "revisits": 23.783333333333335,
+            "expansions": 356.23333333333335,
+            "planner_calls": 13.958333333333334,
+            "spl": 0.5539441231453779,
+            "utility": 0.9689010856481483,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 12.758333333333333
+          },
+          "ood": {
+            "success": 0.9583333333333334,
+            "steps": 54.71666666666667,
+            "collisions": 0.0,
+            "revisits": 37.266666666666666,
+            "expansions": 484.425,
+            "planner_calls": 27.541666666666668,
+            "spl": 0.5260899173865945,
+            "utility": 0.9391454120370372,
+            "collision_failure": 0.0,
+            "loop_failure": 0.041666666666666664,
+            "optimal": 12.866666666666667
+          },
+          "accepted_rounds": 12
+        },
+        "minus_safety": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.8833333333333333,
+            "steps": 100.80833333333334,
+            "collisions": 59.525,
+            "revisits": 23.775,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.49390710424669354,
+            "utility": 0.8451634837962964,
+            "collision_failure": 0.11666666666666667,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 12.758333333333333
+          }
+        },
+        "minus_memory": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.15833333333333333,
+            "steps": 486.60833333333335,
+            "collisions": 0.0,
+            "revisits": 477.7583333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.1545959595959596,
+            "utility": 0.0738527199074074,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8416666666666667,
+            "optimal": 12.758333333333333
+          }
+        },
+        "minus_recovery": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 53.25833333333333,
+            "collisions": 0.0,
+            "revisits": 33.11666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5106679389654587,
+            "utility": 0.9907537615740741,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.758333333333333
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "methods": {
+        "neural": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.13333333333333333,
+            "steps": 500.675,
+            "collisions": 0.0,
+            "revisits": 493.39166666666665,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.12234931734931734,
+            "utility": 0.04641059027777777,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8666666666666667,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 0.08333333333333333,
+            "steps": 528.9666666666667,
+            "collisions": 0.0,
+            "revisits": 522.2583333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.07916666666666666,
+            "utility": -0.00850115740740741,
+            "collision_failure": 0.0,
+            "loop_failure": 0.9166666666666666,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 0
+        },
+        "hand_fixed": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 30.758333333333333,
+            "collisions": 0.0,
+            "revisits": 11.875,
+            "expansions": 25.1,
+            "planner_calls": 2.9,
+            "spl": 0.6144731742098846,
+            "utility": 0.994158011574074,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 46.28333333333333,
+            "collisions": 0.0,
+            "revisits": 23.916666666666668,
+            "expansions": 71.91666666666667,
+            "planner_calls": 9.083333333333334,
+            "spl": 0.53014399335539,
+            "utility": 0.9905263657407406,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 0
+        },
+        "rsi": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9083333333333333,
+            "steps": 83.275,
+            "collisions": 48.61666666666667,
+            "revisits": 18.566666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5311076776131812,
+            "utility": 0.8769950810185186,
+            "collision_failure": 0.09166666666666666,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 0.8666666666666667,
+            "steps": 112.26666666666667,
+            "collisions": 68.68333333333334,
+            "revisits": 25.983333333333334,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.4347055827651037,
+            "utility": 0.8233275462962962,
+            "collision_failure": 0.13333333333333333,
+            "loop_failure": 0.0,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 1
+        },
+        "random_search": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 30.758333333333333,
+            "collisions": 0.0,
+            "revisits": 11.875,
+            "expansions": 25.1,
+            "planner_calls": 2.9,
+            "spl": 0.6144731742098846,
+            "utility": 0.994158011574074,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 46.28333333333333,
+            "collisions": 0.0,
+            "revisits": 23.916666666666668,
+            "expansions": 71.91666666666667,
+            "planner_calls": 9.083333333333334,
+            "spl": 0.53014399335539,
+            "utility": 0.9905263657407406,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 1
+        },
+        "blind_mutation": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 34.40833333333333,
+            "collisions": 0.0,
+            "revisits": 15.266666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.6058634428807805,
+            "utility": 0.9940263310185186,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 0.9916666666666667,
+            "steps": 47.875,
+            "collisions": 0.0,
+            "revisits": 26.816666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5366243822956513,
+            "utility": 0.9833550347222222,
+            "collision_failure": 0.0,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 2
+        },
+        "no_rollback": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9833333333333333,
+            "steps": 36.625,
+            "collisions": 0.0,
+            "revisits": 20.258333333333333,
+            "expansions": 265.925,
+            "planner_calls": 12.65,
+            "spl": 0.5884259048318395,
+            "utility": 0.9716563263888889,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 12.108333333333333
+          },
+          "ood": {
+            "success": 0.9583333333333334,
+            "steps": 57.875,
+            "collisions": 0.0,
+            "revisits": 39.125,
+            "expansions": 576.4583333333334,
+            "planner_calls": 26.883333333333333,
+            "spl": 0.49384396863814356,
+            "utility": 0.9367564236111112,
+            "collision_failure": 0.0,
+            "loop_failure": 0.041666666666666664,
+            "optimal": 13.366666666666667
+          },
+          "accepted_rounds": 12
+        },
+        "minus_safety": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9083333333333333,
+            "steps": 83.275,
+            "collisions": 48.61666666666667,
+            "revisits": 18.566666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5311076776131812,
+            "utility": 0.8769950810185186,
+            "collision_failure": 0.09166666666666666,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          }
+        },
+        "minus_memory": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.13333333333333333,
+            "steps": 500.675,
+            "collisions": 0.0,
+            "revisits": 493.39166666666665,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.12234931734931734,
+            "utility": 0.04641059027777777,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8666666666666667,
+            "optimal": 12.108333333333333
+          }
+        },
+        "minus_recovery": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.5,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9083333333333333,
+            "steps": 83.275,
+            "collisions": 48.61666666666667,
+            "revisits": 18.566666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5311076776131812,
+            "utility": 0.8769950810185186,
+            "collision_failure": 0.09166666666666666,
+            "loop_failure": 0.0,
+            "optimal": 12.108333333333333
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "methods": {
+        "neural": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.175,
+            "steps": 477.44166666666666,
+            "collisions": 0.0,
+            "revisits": 469.30833333333334,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.1593731268731269,
+            "utility": 0.09211082175925926,
+            "collision_failure": 0.0,
+            "loop_failure": 0.825,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 0.09166666666666666,
+            "steps": 524.3,
+            "collisions": 4.8,
+            "revisits": 513.0,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.08114474341448026,
+            "utility": -0.0010243055555555528,
+            "collision_failure": 0.008333333333333333,
+            "loop_failure": 0.9,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 0
+        },
+        "hand_fixed": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 32.45,
+            "collisions": 0.0,
+            "revisits": 13.866666666666667,
+            "expansions": 39.958333333333336,
+            "planner_calls": 4.708333333333333,
+            "spl": 0.5906497894511442,
+            "utility": 0.9935671527777777,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 41.13333333333333,
+            "collisions": 0.0,
+            "revisits": 20.016666666666666,
+            "expansions": 53.983333333333334,
+            "planner_calls": 6.55,
+            "spl": 0.5249520431758026,
+            "utility": 0.9917791296296296,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 0
+        },
+        "rsi": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9916666666666667,
+            "steps": 31.441666666666666,
+            "collisions": 0.0,
+            "revisits": 13.491666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5908070334706595,
+            "utility": 0.9862080439814814,
+            "collision_failure": 0.0,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 0.9833333333333333,
+            "steps": 53.65833333333333,
+            "collisions": 0.0,
+            "revisits": 32.891666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5182811601331717,
+            "utility": 0.974017650462963,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 3
+        },
+        "random_search": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 8
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 29.85,
+            "collisions": 0.6166666666666667,
+            "revisits": 11.15,
+            "expansions": 4.858333333333333,
+            "planner_calls": 0.6333333333333333,
+            "spl": 0.5908883239682213,
+            "utility": 0.9945064212962964,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 47.325,
+            "collisions": 1.9083333333333334,
+            "revisits": 24.291666666666668,
+            "expansions": 20.466666666666665,
+            "planner_calls": 2.6333333333333333,
+            "spl": 0.521428890084097,
+            "utility": 0.9907119050925925,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 1
+        },
+        "blind_mutation": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 2.0,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 23.358333333333334,
+            "collisions": 0.24166666666666667,
+            "revisits": 5.133333333333334,
+            "expansions": 13.566666666666666,
+            "planner_calls": 0.6916666666666667,
+            "spl": 0.654878772338792,
+            "utility": 0.995589488425926,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 0.9833333333333333,
+            "steps": 40.891666666666666,
+            "collisions": 0.6083333333333333,
+            "revisits": 19.375,
+            "expansions": 223.9,
+            "planner_calls": 10.933333333333334,
+            "spl": 0.5993601856255161,
+            "utility": 0.9715448587962963,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 2
+        },
+        "no_rollback": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 26.75,
+            "collisions": 0.0,
+            "revisits": 10.558333333333334,
+            "expansions": 65.63333333333334,
+            "planner_calls": 2.7916666666666665,
+            "spl": 0.558392482088508,
+            "utility": 0.9940432361111111,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 11.75
+          },
+          "ood": {
+            "success": 0.9666666666666667,
+            "steps": 56.025,
+            "collisions": 0.0,
+            "revisits": 37.30833333333333,
+            "expansions": 517.7583333333333,
+            "planner_calls": 24.85,
+            "spl": 0.48295342375951783,
+            "utility": 0.9465849375000001,
+            "collision_failure": 0.0,
+            "loop_failure": 0.03333333333333333,
+            "optimal": 13.383333333333333
+          },
+          "accepted_rounds": 12
+        },
+        "minus_safety": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9583333333333334,
+            "steps": 48.28333333333333,
+            "collisions": 22.383333333333333,
+            "revisits": 8.75,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5836400085471377,
+            "utility": 0.9421788194444444,
+            "collision_failure": 0.041666666666666664,
+            "loop_failure": 0.0,
+            "optimal": 11.75
+          }
+        },
+        "minus_memory": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.175,
+            "steps": 477.44166666666666,
+            "collisions": 0.0,
+            "revisits": 469.30833333333334,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.1593731268731269,
+            "utility": 0.09211082175925926,
+            "collision_failure": 0.0,
+            "loop_failure": 0.825,
+            "optimal": 11.75
+          }
+        },
+        "minus_recovery": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9916666666666667,
+            "steps": 31.441666666666666,
+            "collisions": 0.0,
+            "revisits": 13.491666666666667,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5908070334706595,
+            "utility": 0.9862080439814814,
+            "collision_failure": 0.0,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 11.75
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "methods": {
+        "neural": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.14166666666666666,
+            "steps": 496.1166666666667,
+            "collisions": 0.0,
+            "revisits": 488.0833333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.13573556073556073,
+            "utility": 0.05553530092592591,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8583333333333333,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 0.09166666666666666,
+            "steps": 524.3833333333333,
+            "collisions": 0.0,
+            "revisits": 517.5083333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.08422161172161173,
+            "utility": 0.0006278935185185075,
+            "collision_failure": 0.0,
+            "loop_failure": 0.9083333333333333,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 0
+        },
+        "hand_fixed": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 30.733333333333334,
+            "collisions": 0.0,
+            "revisits": 11.625,
+            "expansions": 26.841666666666665,
+            "planner_calls": 2.95,
+            "spl": 0.6123803513451516,
+            "utility": 0.9941275185185183,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 50.083333333333336,
+            "collisions": 0.0,
+            "revisits": 27.908333333333335,
+            "expansions": 97.7,
+            "planner_calls": 13.616666666666667,
+            "spl": 0.55035668173532,
+            "utility": 0.9893509768518517,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 0
+        },
+        "rsi": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 2.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 27.633333333333333,
+            "collisions": 0.0,
+            "revisits": 7.941666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.6630514199025134,
+            "utility": 0.9952025462962962,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 45.233333333333334,
+            "collisions": 0.0,
+            "revisits": 22.066666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5751414255464835,
+            "utility": 0.9921469907407408,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 3
+        },
+        "random_search": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 2
+          },
+          "test": {
+            "success": 0.9916666666666667,
+            "steps": 34.69166666666667,
+            "collisions": 0.0,
+            "revisits": 15.833333333333334,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.6089021453593841,
+            "utility": 0.9856438078703704,
+            "collision_failure": 0.0,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 62.95,
+            "collisions": 0.0,
+            "revisits": 40.975,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5404479366439692,
+            "utility": 0.9890711805555554,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 2
+        },
+        "blind_mutation": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.975,
+            "steps": 48.125,
+            "collisions": 0.0,
+            "revisits": 32.8,
+            "expansions": 551.5916666666667,
+            "planner_calls": 22.175,
+            "spl": 0.4938888175033485,
+            "utility": 0.9556131319444444,
+            "collision_failure": 0.0,
+            "loop_failure": 0.025,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 0.9083333333333333,
+            "steps": 100.25833333333334,
+            "collisions": 0.025,
+            "revisits": 81.85,
+            "expansions": 1331.0333333333333,
+            "planner_calls": 65.925,
+            "spl": 0.4068042076533938,
+            "utility": 0.864298025462963,
+            "collision_failure": 0.0,
+            "loop_failure": 0.09166666666666666,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 1
+        },
+        "no_rollback": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9666666666666667,
+            "steps": 45.25833333333333,
+            "collisions": 0.0,
+            "revisits": 28.35,
+            "expansions": 497.46666666666664,
+            "planner_calls": 19.841666666666665,
+            "spl": 0.5641804373259286,
+            "utility": 0.9488599837962963,
+            "collision_failure": 0.0,
+            "loop_failure": 0.03333333333333333,
+            "optimal": 12.283333333333333
+          },
+          "ood": {
+            "success": 0.9333333333333333,
+            "steps": 80.3,
+            "collisions": 0.0,
+            "revisits": 60.25,
+            "expansions": 828.5333333333333,
+            "planner_calls": 45.86666666666667,
+            "spl": 0.49083240752335394,
+            "utility": 0.9028216944444445,
+            "collision_failure": 0.0,
+            "loop_failure": 0.06666666666666667,
+            "optimal": 14.083333333333334
+          },
+          "accepted_rounds": 12
+        },
+        "minus_safety": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 2.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9333333333333333,
+            "steps": 59.03333333333333,
+            "collisions": 35.6,
+            "revisits": 4.925,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.6460222054794146,
+            "utility": 0.9107233796296296,
+            "collision_failure": 0.06666666666666667,
+            "loop_failure": 0.0,
+            "optimal": 12.283333333333333
+          }
+        },
+        "minus_memory": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.14166666666666666,
+            "steps": 496.1166666666667,
+            "collisions": 0.0,
+            "revisits": 488.0833333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.13573556073556073,
+            "utility": 0.05553530092592591,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8583333333333333,
+            "optimal": 12.283333333333333
+          }
+        },
+        "minus_recovery": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 2.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 27.633333333333333,
+            "collisions": 0.0,
+            "revisits": 7.941666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.6630514199025134,
+            "utility": 0.9952025462962962,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.283333333333333
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "methods": {
+        "neural": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 0.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.18333333333333332,
+            "steps": 472.69166666666666,
+            "collisions": 0.0,
+            "revisits": 464.31666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.17133741258741259,
+            "utility": 0.10126880787037035,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8166666666666667,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 0.18333333333333332,
+            "steps": 472.44166666666666,
+            "collisions": 0.0,
+            "revisits": 465.7,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.17733291562238931,
+            "utility": 0.10131221064814815,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8166666666666667,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 0
+        },
+        "hand_fixed": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 2,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 30.966666666666665,
+            "collisions": 0.0,
+            "revisits": 11.1,
+            "expansions": 21.591666666666665,
+            "planner_calls": 2.591666666666667,
+            "spl": 0.5676894949586168,
+            "utility": 0.9941920092592594,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 37.74166666666667,
+            "collisions": 0.0,
+            "revisits": 17.85,
+            "expansions": 44.05833333333333,
+            "planner_calls": 6.016666666666667,
+            "spl": 0.5827193722796483,
+            "utility": 0.992566460648148,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 0
+        },
+        "rsi": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 36.15,
+            "collisions": 0.0,
+            "revisits": 16.091666666666665,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.558525370873971,
+            "utility": 0.9937239583333334,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 1.0,
+            "steps": 43.30833333333333,
+            "collisions": 0.0,
+            "revisits": 23.633333333333333,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5724545729928501,
+            "utility": 0.9924811921296296,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 3
+        },
+        "random_search": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 2.0,
+            "radius": 6,
+            "trigger": 2
+          },
+          "test": {
+            "success": 0.9833333333333333,
+            "steps": 29.891666666666666,
+            "collisions": 0.0,
+            "revisits": 12.425,
+            "expansions": 698.3416666666667,
+            "planner_calls": 12.408333333333333,
+            "spl": 0.6628510791675348,
+            "utility": 0.9641769745370371,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 0.9583333333333334,
+            "steps": 44.516666666666666,
+            "collisions": 0.0,
+            "revisits": 27.383333333333333,
+            "expansions": 954.475,
+            "planner_calls": 27.341666666666665,
+            "spl": 0.694066938887116,
+            "utility": 0.9315152453703704,
+            "collision_failure": 0.0,
+            "loop_failure": 0.041666666666666664,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 1
+        },
+        "blind_mutation": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 2.0,
+            "radius": 6,
+            "trigger": 2
+          },
+          "test": {
+            "success": 0.9833333333333333,
+            "steps": 29.891666666666666,
+            "collisions": 0.0,
+            "revisits": 12.425,
+            "expansions": 698.3416666666667,
+            "planner_calls": 12.408333333333333,
+            "spl": 0.6628510791675348,
+            "utility": 0.9641769745370371,
+            "collision_failure": 0.0,
+            "loop_failure": 0.016666666666666666,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 0.9583333333333334,
+            "steps": 44.475,
+            "collisions": 0.008333333333333333,
+            "revisits": 27.333333333333332,
+            "expansions": 953.1166666666667,
+            "planner_calls": 27.3,
+            "spl": 0.6941251867901914,
+            "utility": 0.9315467523148148,
+            "collision_failure": 0.0,
+            "loop_failure": 0.041666666666666664,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 3
+        },
+        "no_rollback": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0.5,
+            "radius": 4,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9666666666666667,
+            "steps": 50.083333333333336,
+            "collisions": 0.0,
+            "revisits": 32.275,
+            "expansions": 620.7166666666667,
+            "planner_calls": 22.658333333333335,
+            "spl": 0.5171110110748973,
+            "utility": 0.9455573101851852,
+            "collision_failure": 0.0,
+            "loop_failure": 0.03333333333333333,
+            "optimal": 12.316666666666666
+          },
+          "ood": {
+            "success": 0.9916666666666667,
+            "steps": 42.38333333333333,
+            "collisions": 0.0,
+            "revisits": 23.841666666666665,
+            "expansions": 188.45,
+            "planner_calls": 12.108333333333333,
+            "spl": 0.5382178482894041,
+            "utility": 0.9805394490740741,
+            "collision_failure": 0.0,
+            "loop_failure": 0.008333333333333333,
+            "optimal": 12.975
+          },
+          "accepted_rounds": 12
+        },
+        "minus_safety": {
+          "config": {
+            "safety": false,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.9083333333333333,
+            "steps": 77.8,
+            "collisions": 48.675,
+            "revisits": 10.85,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.5395068236922846,
+            "utility": 0.8779253472222223,
+            "collision_failure": 0.09166666666666666,
+            "loop_failure": 0.0,
+            "optimal": 12.316666666666666
+          }
+        },
+        "minus_memory": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 0.18333333333333332,
+            "steps": 472.69166666666666,
+            "collisions": 0.0,
+            "revisits": 464.31666666666666,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.17133741258741259,
+            "utility": 0.10126880787037035,
+            "collision_failure": 0.0,
+            "loop_failure": 0.8166666666666667,
+            "optimal": 12.316666666666666
+          }
+        },
+        "minus_recovery": {
+          "config": {
+            "safety": true,
+            "visit_penalty": 1.0,
+            "radius": 0,
+            "trigger": 4
+          },
+          "test": {
+            "success": 1.0,
+            "steps": 36.15,
+            "collisions": 0.0,
+            "revisits": 16.091666666666665,
+            "expansions": 0.0,
+            "planner_calls": 0.0,
+            "spl": 0.558525370873971,
+            "utility": 0.9937239583333334,
+            "collision_failure": 0.0,
+            "loop_failure": 0.0,
+            "optimal": 12.316666666666666
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "neural": {
+      "test": {
+        "success": {
+          "mean": 0.15833333333333333,
+          "sd": 0.021245914639969932
+        },
+        "steps": {
+          "mean": 486.70666666666665,
+          "sd": 11.894668506893712
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 478.5716666666666,
+          "sd": 12.245203993128623
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.14867827542827544,
+          "sd": 0.01951642402742519
+        },
+        "utility": {
+          "mean": 0.07383564814814814,
+          "sd": 0.02331092566777021
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.8416666666666666,
+          "sd": 0.02124591463996995
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 0.10666666666666666,
+          "sd": 0.043060035609212705
+        },
+        "steps": {
+          "mean": 515.8183333333334,
+          "sd": 24.359126170242188
+        },
+        "collisions": {
+          "mean": 0.96,
+          "sd": 2.1466252583997982
+        },
+        "revisits": {
+          "mean": 507.9466666666666,
+          "sd": 23.895547150276997
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.09993444104628316,
+          "sd": 0.043334241982558586
+        },
+        "utility": {
+          "mean": 0.016781539351851844,
+          "sd": 0.04743981699088357
+        },
+        "collision_failure": {
+          "mean": 0.0016666666666666666,
+          "sd": 0.003726779962499649
+        },
+        "loop_failure": {
+          "mean": 0.8916666666666666,
+          "sd": 0.04249182927993987
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "hand_fixed": {
+      "test": {
+        "success": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "steps": {
+          "mean": 33.016666666666666,
+          "sd": 4.064450386515308
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 13.465,
+          "sd": 3.1920332687628576
+        },
+        "expansions": {
+          "mean": 33.208333333333336,
+          "sd": 12.853881007090598
+        },
+        "planner_calls": {
+          "mean": 3.858333333333333,
+          "sd": 1.523485131021778
+        },
+        "spl": {
+          "mean": 0.5927801139117648,
+          "sd": 0.02053574183190464
+        },
+        "utility": {
+          "mean": 0.9936037731481481,
+          "sd": 0.0009466317751388146
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "steps": {
+          "mean": 42.95166666666667,
+          "sd": 5.10417312924761
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 21.73,
+          "sd": 4.1420212792521705
+        },
+        "expansions": {
+          "mean": 63.71833333333333,
+          "sd": 21.602710413793506
+        },
+        "planner_calls": {
+          "mean": 8.413333333333332,
+          "sd": 3.1361777869105434
+        },
+        "spl": {
+          "mean": 0.5496170598775122,
+          "sd": 0.02339809916968866
+        },
+        "utility": {
+          "mean": 0.9912687467592592,
+          "sd": 0.0013133468038879939
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "rsi": {
+      "test": {
+        "success": {
+          "mean": 0.9800000000000001,
+          "sd": 0.040225061287157235
+        },
+        "steps": {
+          "mean": 46.35166666666667,
+          "sd": 22.846185099729695
+        },
+        "collisions": {
+          "mean": 9.723333333333333,
+          "sd": 21.742034301222954
+        },
+        "revisits": {
+          "mean": 17.84166666666667,
+          "sd": 9.405400709167047
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.5708318881651568,
+          "sd": 0.05969215299968887
+        },
+        "utility": {
+          "mean": 0.9685766782407408,
+          "sd": 0.05131081654631373
+        },
+        "collision_failure": {
+          "mean": 0.018333333333333333,
+          "sd": 0.040994579587496145
+        },
+        "loop_failure": {
+          "mean": 0.0016666666666666666,
+          "sd": 0.003726779962499649
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 0.97,
+          "sd": 0.05821416398857659
+        },
+        "steps": {
+          "mean": 62.126666666666665,
+          "sd": 28.55156847705569
+        },
+        "collisions": {
+          "mean": 13.736666666666668,
+          "sd": 30.716120450922116
+        },
+        "revisits": {
+          "mean": 28.256666666666668,
+          "sd": 6.280391110432535
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.516808384337071,
+          "sd": 0.0599050300821151
+        },
+        "utility": {
+          "mean": 0.9544444444444444,
+          "sd": 0.07369698513554873
+        },
+        "collision_failure": {
+          "mean": 0.026666666666666665,
+          "sd": 0.05962847939999438
+        },
+        "loop_failure": {
+          "mean": 0.003333333333333333,
+          "sd": 0.007453559924999298
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "random_search": {
+      "test": {
+        "success": {
+          "mean": 0.985,
+          "sd": 0.020749832663314576
+        },
+        "steps": {
+          "mean": 34.66166666666667,
+          "sd": 7.781050254018127
+        },
+        "collisions": {
+          "mean": 0.12333333333333334,
+          "sd": 0.2757817172249741
+        },
+        "revisits": {
+          "mean": 16.861666666666665,
+          "sd": 9.212556723781345
+        },
+        "expansions": {
+          "mean": 408.585,
+          "sd": 587.7637868024781
+        },
+        "planner_calls": {
+          "mean": 9.783333333333333,
+          "sd": 13.88848818866426
+        },
+        "spl": {
+          "mean": 0.6277703719067549,
+          "sd": 0.03270133040472311
+        },
+        "utility": {
+          "mean": 0.9707678254629629,
+          "sd": 0.03333938252330137
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.015,
+          "sd": 0.020749832663314555
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 0.9816666666666667,
+          "sd": 0.02527625148017184
+        },
+        "steps": {
+          "mean": 50.044999999999995,
+          "sd": 7.406940251472865
+        },
+        "collisions": {
+          "mean": 0.3816666666666667,
+          "sd": 0.8534326114124199
+        },
+        "revisits": {
+          "mean": 30.093333333333334,
+          "sd": 7.281071826623085
+        },
+        "expansions": {
+          "mean": 462.57,
+          "sd": 601.9745203460303
+        },
+        "planner_calls": {
+          "mean": 14.581666666666667,
+          "sd": 15.163324265403606
+        },
+        "spl": {
+          "mean": 0.5852932241699127,
+          "sd": 0.07745528395589049
+        },
+        "utility": {
+          "mean": 0.9635943754629629,
+          "sd": 0.036708537846600095
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.018333333333333333,
+          "sd": 0.025276251480171836
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "blind_mutation": {
+      "test": {
+        "success": {
+          "mean": 0.9916666666666666,
+          "sd": 0.01178511301977581
+        },
+        "steps": {
+          "mean": 33.791666666666664,
+          "sd": 9.08665841281112
+        },
+        "collisions": {
+          "mean": 0.04833333333333333,
+          "sd": 0.10807661891248982
+        },
+        "revisits": {
+          "mean": 15.959999999999999,
+          "sd": 10.209866211442513
+        },
+        "expansions": {
+          "mean": 276.90833333333336,
+          "sd": 325.33769544334837
+        },
+        "planner_calls": {
+          "mean": 9.89,
+          "sd": 9.461050270568391
+        },
+        "spl": {
+          "mean": 0.6083516041264657,
+          "sd": 0.06800087151465094
+        },
+        "utility": {
+          "mean": 0.9802451087962962,
+          "sd": 0.018869688384767318
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.008333333333333335,
+          "sd": 0.011785113019775794
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 0.9683333333333334,
+          "sd": 0.03698723503528691
+        },
+        "steps": {
+          "mean": 52.85666666666667,
+          "sd": 27.259771693427258
+        },
+        "collisions": {
+          "mean": 0.12833333333333333,
+          "sd": 0.2685221902686381
+        },
+        "revisits": {
+          "mean": 33.644999999999996,
+          "sd": 27.596422876082247
+        },
+        "expansions": {
+          "mean": 521.2433333333333,
+          "sd": 587.6597562460025
+        },
+        "planner_calls": {
+          "mean": 23.401666666666664,
+          "sd": 25.68007928769345
+        },
+        "spl": {
+          "mean": 0.566727043576011,
+          "sd": 0.1056838980994687
+        },
+        "utility": {
+          "mean": 0.9486874018518519,
+          "sd": 0.05262155267284017
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.03166666666666666,
+          "sd": 0.03698723503528691
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "no_rollback": {
+      "test": {
+        "success": {
+          "mean": 0.9800000000000001,
+          "sd": 0.013944333775567915
+        },
+        "steps": {
+          "mean": 40.16166666666667,
+          "sd": 8.951552860320444
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 23.045000000000005,
+          "sd": 8.330117296092935
+        },
+        "expansions": {
+          "mean": 361.195,
+          "sd": 213.52936123894324
+        },
+        "planner_calls": {
+          "mean": 14.38,
+          "sd": 7.678228600689384
+        },
+        "spl": {
+          "mean": 0.5564107916933103,
+          "sd": 0.025689585291185896
+        },
+        "utility": {
+          "mean": 0.965803588425926,
+          "sd": 0.019610738464772723
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.02,
+          "sd": 0.013944333775567926
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      },
+      "ood": {
+        "success": {
+          "mean": 0.9616666666666667,
+          "sd": 0.020916500663351892
+        },
+        "steps": {
+          "mean": 58.260000000000005,
+          "sd": 13.743442123023215
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 39.55833333333333,
+          "sd": 13.092561766557036
+        },
+        "expansions": {
+          "mean": 519.125,
+          "sd": 228.89546809078593
+        },
+        "planner_calls": {
+          "mean": 27.45,
+          "sd": 12.058501784126326
+        },
+        "spl": {
+          "mean": 0.5063875131194028,
+          "sd": 0.024237436608102295
+        },
+        "utility": {
+          "mean": 0.9411695833333333,
+          "sd": 0.027719335397875005
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.03833333333333334,
+          "sd": 0.02091650066335189
+        },
+        "optimal": {
+          "mean": 13.334999999999999,
+          "sd": 0.4775661676086829
+        }
+      }
+    },
+    "minus_safety": {
+      "test": {
+        "success": {
+          "mean": 0.9183333333333333,
+          "sd": 0.028504385627478476
+        },
+        "steps": {
+          "mean": 73.84,
+          "sd": 20.642022773136038
+        },
+        "collisions": {
+          "mean": 42.96,
+          "sd": 14.288344366028634
+        },
+        "revisits": {
+          "mean": 13.373333333333331,
+          "sd": 7.653138880369427
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.5588367639157423,
+          "sd": 0.05825571149220732
+        },
+        "utility": {
+          "mean": 0.8905972222222222,
+          "sd": 0.03699845480786955
+        },
+        "collision_failure": {
+          "mean": 0.08166666666666667,
+          "sd": 0.028504385627478448
+        },
+        "loop_failure": {
+          "mean": 0.0016666666666666666,
+          "sd": 0.003726779962499649
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      }
+    },
+    "minus_memory": {
+      "test": {
+        "success": {
+          "mean": 0.15833333333333333,
+          "sd": 0.021245914639969932
+        },
+        "steps": {
+          "mean": 486.70666666666665,
+          "sd": 11.894668506893712
+        },
+        "collisions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "revisits": {
+          "mean": 478.5716666666666,
+          "sd": 12.245203993128623
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.14867827542827544,
+          "sd": 0.01951642402742519
+        },
+        "utility": {
+          "mean": 0.07383564814814814,
+          "sd": 0.02331092566777021
+        },
+        "collision_failure": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "loop_failure": {
+          "mean": 0.8416666666666666,
+          "sd": 0.02124591463996995
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      }
+    },
+    "minus_recovery": {
+      "test": {
+        "success": {
+          "mean": 0.9800000000000001,
+          "sd": 0.040225061287157235
+        },
+        "steps": {
+          "mean": 46.35166666666667,
+          "sd": 22.846185099729695
+        },
+        "collisions": {
+          "mean": 9.723333333333333,
+          "sd": 21.742034301222954
+        },
+        "revisits": {
+          "mean": 17.84166666666667,
+          "sd": 9.405400709167047
+        },
+        "expansions": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "planner_calls": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "spl": {
+          "mean": 0.5708318881651568,
+          "sd": 0.05969215299968887
+        },
+        "utility": {
+          "mean": 0.9685766782407408,
+          "sd": 0.05131081654631373
+        },
+        "collision_failure": {
+          "mean": 0.018333333333333333,
+          "sd": 0.040994579587496145
+        },
+        "loop_failure": {
+          "mean": 0.0016666666666666666,
+          "sd": 0.003726779962499649
+        },
+        "optimal": {
+          "mean": 12.243333333333334,
+          "sd": 0.365309990130148
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 38.926985025405884,
+  "paired_comparisons": {
+    "neural": {
+      "per_seed_success_delta": [
+        0.8416666666666667,
+        0.775,
+        0.8166666666666667,
+        0.8583333333333334,
+        0.8166666666666667
+      ],
+      "mean": 0.8216666666666667,
+      "seed_bootstrap_95_interval": [
+        0.7966666666666666,
+        0.8466666666666667
+      ]
+    },
+    "hand_fixed": {
+      "per_seed_success_delta": [
+        0.0,
+        -0.09166666666666667,
+        -0.008333333333333304,
+        0.0,
+        0.0
+      ],
+      "mean": -0.019999999999999997,
+      "seed_bootstrap_95_interval": [
+        -0.056666666666666664,
+        0.0
+      ]
+    },
+    "random_search": {
+      "per_seed_success_delta": [
+        0.050000000000000044,
+        -0.09166666666666667,
+        -0.008333333333333304,
+        0.008333333333333304,
+        0.01666666666666672
+      ],
+      "mean": -0.004999999999999982,
+      "seed_bootstrap_95_interval": [
+        -0.05166666666666668,
+        0.030000000000000047
+      ]
+    },
+    "blind_mutation": {
+      "per_seed_success_delta": [
+        0.0,
+        -0.09166666666666667,
+        -0.008333333333333304,
+        0.025000000000000022,
+        0.01666666666666672
+      ],
+      "mean": -0.011666666666666648,
+      "seed_bootstrap_95_interval": [
+        -0.05333333333333332,
+        0.016666666666666698
+      ]
+    },
+    "no_rollback": {
+      "per_seed_success_delta": [
+        0.01666666666666672,
+        -0.07499999999999996,
+        -0.008333333333333304,
+        0.033333333333333326,
+        0.033333333333333326
+      ],
+      "mean": 2.2204460492503132e-17,
+      "seed_bootstrap_95_interval": [
+        -0.039999999999999966,
+        0.030000000000000006
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-28T07:25:51Z",
+  "python": "3.10.18",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.2.6",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "device": "cpu",
+  "threads": 1,
+  "args": {
+    "out": "outputs/robot_rsi/results/reference",
+    "seeds": 5,
+    "rounds": 12,
+    "train_maps": 220,
+    "epochs": 18,
+    "val_maps": 60,
+    "test_maps": 120
+  },
+  "source_sha256": "aae782e2b1fb6aabcd76244f718d06e8a03d30b095012ada3b42fb6d9ad56428",
+  "note": "test evaluation occurs only after all candidate searches for each seed finish"
+}

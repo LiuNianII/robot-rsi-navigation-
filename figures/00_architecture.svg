@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="580" height="245" preserveAspectRatio="xMinYMin meet" viewBox="0 0 580 245" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="580" height="245"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-245)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="20" y="155" width="140" height="55" rx="5" ry="0" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="40.4835" y="189" style="font-family: Helvetica; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,378) scale(1,-1)">Frozen neural policy</text>
+			<text x="61.099999999999994" y="168" style="font-family: Helvetica; font-size: 8px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,336) scale(1,-1)">27-64-64-4 MLP</text>
+			<rect x="215" y="155" width="140" height="55" rx="5" ry="0" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="254.7445" y="189" style="font-family: Helvetica; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,378) scale(1,-1)">Harness h(t)</text>
+			<text x="238.992" y="168" style="font-family: Helvetica; font-size: 8px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,336) scale(1,-1)">mask / memory / recovery</text>
+			<rect x="410" y="155" width="145" height="55" rx="5" ry="0" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="443.98900000000003" y="189" style="font-family: Helvetica; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,378) scale(1,-1)">Robot simulator</text>
+			<text x="439.596" y="168" style="font-family: Helvetica; font-size: 8px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,336) scale(1,-1)">success / collision / loop</text>
+			<rect x="215" y="35" width="140" height="65" rx="5" ry="0" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<text x="233.487" y="79" style="font-family: Helvetica; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,158) scale(1,-1)">Feedback + mutation</text>
+			<text x="239.204" y="48" style="font-family: Helvetica; font-size: 8px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,96) scale(1,-1)">validation only; fixed rules</text>
+			<path d="M 160,180 L 215,180 Z" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="215 180, 208 177, 208 183" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,34%,53%); fill-rule: evenodd;"/>
+			<path d="M 355,180 L 410,180 Z" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="410 180, 403 177, 403 183" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,34%,53%); fill-rule: evenodd;"/>
+			<path d="M 480,155 L 480,65 Z" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="480 65, 477 72, 483 72" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,34%,53%); fill-rule: evenodd;"/>
+			<path d="M 480,65 L 355,65 Z" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="355 65, 362 68, 362 62" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,34%,53%); fill-rule: evenodd;"/>
+			<path d="M 285,100 L 285,155 Z" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<polygon points="285 155, 288 148, 282 148" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,34%,53%); fill-rule: evenodd;"/>
+			<text x="390" y="73" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,146) scale(1,-1)">diagnostics</text>
+			<text x="292" y="123" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,246) scale(1,-1)">accept / rollback</text>
+			<text x="20" y="10" style="font-family: Helvetica; font-size: 10px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,20) scale(1,-1)">Test maps are evaluated only after the search; weights never change in the loop.</text>
+		</g>
+	</g>
+</svg>

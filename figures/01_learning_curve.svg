@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="580" height="290" preserveAspectRatio="xMinYMin meet" viewBox="0 0 580 290" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="580" height="290"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-290)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 50,45 L 540,45 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="36.996" y="42" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,84) scale(1,-1)">0</text>
+			<path d="M 50,86 L 540,86 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="29.49" y="83.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,166) scale(1,-1)">0.2</text>
+			<path d="M 50,127 L 540,127 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="29.49" y="124.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,248) scale(1,-1)">0.4</text>
+			<path d="M 50,168 L 540,168 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="29.49" y="165.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,330) scale(1,-1)">0.6</text>
+			<path d="M 50,209 L 540,209 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="29.49" y="206.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,412) scale(1,-1)">0.8</text>
+			<path d="M 50,250 L 540,250 Z" style="stroke: rgb(85%,86%,88%); stroke-linecap: butt; stroke-width: 0.4;"/>
+			<text x="29.49" y="247.0" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,494) scale(1,-1)">1.0</text>
+			<path d="M 50,45 L 540,45 Z" style="stroke: rgb(37%,40%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 50,45 L 50,250 Z" style="stroke: rgb(37%,40%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="50 82.58333, 90.83333 241.4583, 131.6667 250, 172.5 250, 213.3333 250, 254.1667 250, 295 250, 335.8333 250, 376.6667 250, 417.5 250, 458.3333 250, 499.1667 250, 540 250, 540 231.2083, 499.1667 231.2083, 458.3333 231.2083, 417.5 231.2083, 376.6667 231.2083, 335.8333 231.2083, 295 231.2083, 254.1667 231.2083, 213.3333 231.2083, 172.5 231.2083, 131.6667 231.2083, 90.83333 226.0833, 50 72.33333" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<polyline points="50 77.8, 90.83333 237.0167, 131.6667 249.3167, 172.5 249.3167, 213.3333 249.3167, 254.1667 249.3167, 295 249.3167, 335.8333 249.3167, 376.6667 249.3167, 417.5 249.3167, 458.3333 249.3167, 499.1667 249.3167, 540 249.3167" style="stroke: rgb(12%,34%,53%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polyline points="50 77.45833, 90.83333 234.625, 131.6667 245.2167, 172.5 245.2167, 213.3333 245.5583, 254.1667 245.9, 295 245.9, 335.8333 245.9, 376.6667 245.9, 417.5 245.9, 458.3333 245.9, 499.1667 245.9, 540 245.9" style="stroke: rgb(70%,26%,21%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<text x="47.498" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">0</text>
+			<text x="88.33133333333335" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">1</text>
+			<text x="129.16466666666668" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">2</text>
+			<text x="169.998" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">3</text>
+			<text x="210.83133333333333" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">4</text>
+			<text x="251.66466666666665" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">5</text>
+			<text x="292.498" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">6</text>
+			<text x="333.3313333333333" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">7</text>
+			<text x="374.1646666666667" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">8</text>
+			<text x="414.998" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">9</text>
+			<text x="453.3293333333333" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">10</text>
+			<text x="494.16266666666667" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">11</text>
+			<text x="534.996" y="29" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,58) scale(1,-1)">12</text>
+			<text x="50" y="270" style="font-family: Helvetica; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,540) scale(1,-1)">RSI deployed checkpoints: mean across 5 independent runs</text>
+			<text x="273.035" y="12" style="font-family: Helvetica; font-size: 10px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,24) scale(1,-1)">Candidate round</text>
+			<text x="390" y="85" style="font-family: Helvetica; font-size: 10px;fill: rgb(12%,34%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">Validation</text>
+			<text x="390" y="68" style="font-family: Helvetica; font-size: 10px;fill: rgb(70%,26%,21%); stroke:none;" transform="translate(0,136) scale(1,-1)">Test (retrospective)</text>
+			<text x="55" y="255" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,510) scale(1,-1)">Success rate</text>
+			<text x="390" y="51" style="font-family: Helvetica; font-size: 9px;fill: rgb(37%,40%,42%); stroke:none;" transform="translate(0,102) scale(1,-1)">Shading: test min-max</text>
+		</g>
+	</g>
+</svg>

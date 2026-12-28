@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-12-28T07:46:28Z",
+  "unit_tests": {
+    "passed": 5,
+    "stdout": "",
+    "stderr": "test_feedback_changes_proposal (test_core.CoreTests) ... ok\ntest_maps_are_reproducible_and_solvable (test_core.CoreTests) ... ok\ntest_planner_does_not_read_outside_radius (test_core.CoreTests) ... ok\ntest_rejected_candidate_keeps_incumbent (test_core.CoreTests) ... ok\ntest_safety_mask_prevents_collision (test_core.CoreTests) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.112s\n\nOK\n"
+  },
+  "log_audit": {
+    "ok": true,
+    "audited_candidate_rounds": 240,
+    "accepted_rounds_all_search_methods": 88,
+    "policy_and_source_files_available": true
+  },
+  "full_reproduction": {
+    "same_per_seed_results": true,
+    "same_aggregates": true,
+    "same_paired_comparisons": true,
+    "matching_training_and_search_json_files": 25,
+    "reference_seconds": 38.926985025405884,
+    "reproduction_seconds": 68.51201391220093
+  },
+  "report": {
+    "pages": 15,
+    "reference_links": 17,
+    "renderer": "Poppler pdftoppm",
+    "all_pages_visually_reviewed": true,
+    "cjk_fonts_embedded": true,
+    "mathematical_minus_rendered_as_ascii": true
+  },
+  "note": "Personal student rerun and repository upload remain to be done by the student."
+}
